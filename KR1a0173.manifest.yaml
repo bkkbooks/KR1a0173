@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR1a0173/v1
+canonical_location: https://kanripo.org/bkk/KR1a0173/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 周易卦序論一卷
+  identifiers:
+    krp: KR1a0173
+  tags:
+    kr-categories: KR1a
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1a0173.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR1a0173_001.yaml
+    hash: sha256:51bd0c0e5a39b52f1672e2129f62de30ecb27b15af5355a3c32c82acbd415dcf
+  markers:
+  - seq: 1
+    role: markers
+    filename: assets/KR1a0173_001.markers.yaml
+    hash: sha256:c462fe17f10de325337f02def69257260ad2758e0c460123a462789462b7c21e
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1a0173_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 49
+  label: 周易上經
+  type: section
+  level: 1
+hash: sha256:0fe0432f1c9008aa0525f40dfa45d74672f06f8b7b569e8983495ee3220933ee

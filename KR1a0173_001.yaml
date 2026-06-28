@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1a0173/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 周易上經蒙險而止山也險而動泉也動靜皆蒙險故曰山下缺依文義當有水蒙二字徐堅初學記卷五太平御覽卷三十八
+  hash: sha256:9232a6b2d81dac1315ac6cd768605e6f68d8581fd34c40c5dee14e5b48cfa30a
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1a0173_CHANT_001-1a.1-h}
+metadata:
+  title: 周易卦序論一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR1a0173.xml
+hash: sha256:51bd0c0e5a39b52f1672e2129f62de30ecb27b15af5355a3c32c82acbd415dcf
